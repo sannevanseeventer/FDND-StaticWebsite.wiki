@@ -12,6 +12,4 @@
 
 6. 🦵🏼 [Standups](..)
 
-7. 🔥 [Kampvuursessie](..)
-
-8. ✅ [Feedback](..)
+7. ✅ [Feedback](..)
